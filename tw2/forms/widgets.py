@@ -426,9 +426,9 @@ class SelectionField(FormField):
             for option in self._iterate_options(
                 group and optgroup[1] or [optgroup]):
 
-                if len(option) is 2:
+                if len(option) == 2:
                     option_attrs = {}
-                elif len(option) is 3:
+                elif len(option) == 3:
                     option_attrs = dict(option[2])
                 option_attrs['value'] = option[0]
                 if self.field_type:
